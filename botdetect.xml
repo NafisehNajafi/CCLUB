@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<botdetect xmlns="https://captcha.com/schema/net"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="https://captcha.com/schema/net 
+             https://captcha.com/schema/net/botdetect-4.4.2.xsd">
+
+  <captchaStyles>
+    <captchaStyle>
+      <name>captchaStyle</name>
+      <userInputID>userCaptchaInput</userInputID>
+      <soundEnabled>false</soundEnabled>
+      <codeStyle>Numeric</codeStyle>
+      <codeTimeout>300</codeTimeout>
+      <codeLength>4-6</codeLength>
+      <helpLinkMode>Image</helpLinkMode>
+      <imageStyle>Chipped</imageStyle>
+      <imageWidth>220</imageWidth>
+      <imageHeight>50</imageHeight>
+      <customDarkColor>#0ABAB5</customDarkColor>
+      <customLightColor>#ffffff</customLightColor>
+      <imageTooltip>اعدادی که مشاهده می کنید در کادر مربوطه وارد کنید.</imageTooltip>
+      <reloadTooltip>ایجاد کد جدید</reloadTooltip>
+      <helpLinkUrl></helpLinkUrl>
+    </captchaStyle>
+
+  </captchaStyles>
+
+
+
+
+</botdetect>
